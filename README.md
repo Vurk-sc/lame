@@ -41,6 +41,14 @@ Request body (JSON):
 5. Deploy: `vercel --prod`
 6. Set `kAuthBaseUrl` in `src/auth/vercel_auth.h`.
 
+## Key generator
+
+From ercel auth:
+```powershell
+.\make-key.cmd --count 1 --note "user1" --days 30
+```
+Options: --count, --note, --days, --expires <iso>, --inactive, --json. The command prints the license key and Supabase SQL (stores only SHA-256 hash).
+
 ## Managing
 - Revoke/disable: `update public.licenses set active=false where key_hash=encode(digest(upper('lame-...'), 'sha256'),'hex');`
 - Reset HWID: `delete from public.license_hwids where license_hash=encode(digest(upper('lame-...'), 'sha256'),'hex');`
