@@ -1,4 +1,4 @@
-﻿import crypto from "node:crypto";
+import crypto from "node:crypto";
 import { LICENSE_RE, SESSION_TTL_SECONDS, TS_SKEW_MS, assertMethod, bindHwidOrCheck, genericError, getLicenseByKey, hashLicense, json, readJsonBody, signToken, validateLicenseRecord } from "../lib/auth.js";
 
 export default async function handler(req, res) {

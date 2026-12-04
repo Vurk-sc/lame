@@ -1,4 +1,4 @@
-﻿# lame Vercel Auth (Supabase)
+# lame Vercel Auth (Supabase)
 
 Simple license-key auth for the `lame` client. Uses Vercel serverless functions + Supabase for license storage and HWID binding.
 
