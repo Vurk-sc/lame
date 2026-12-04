@@ -1,0 +1,6 @@
+15:54:35.351 Running build in Washington, D.C., USA (East) – iad1
+15:54:35.352 Build machine configuration: 2 cores, 8 GB
+15:54:35.397 Cloning github.com/Vurk-sc/lame-auth (Branch: main, Commit: 4c87f22)
+15:54:35.399 Skipping build cache, deployment was triggered without cache.
+15:54:48.308 There was a permanent problem cloning the repo.
+15:54:48.318 Cloning failed
